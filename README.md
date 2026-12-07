@@ -11,7 +11,7 @@
 
 ### Introduction
 
-During Week 3 of my cybersecurity internship, I completed two practical projects focused on password cracking and password security.
+During Week 3 of my internship, I completed two practical projects focused on password cracking and password security.
 
 The projects involved recovering the password of a protected PDF document using John the Ripper (JTR) and Networkwalks online tools.
 
